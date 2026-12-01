@@ -1,0 +1,41 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Client/project working data (keep outside this public repository)
+project-workspace/
+client-data/
+project-context/
+private-context/
+*.xlsx
+*.xls
+*.xlsm
+*.docx
+*.pptx
+*.pdf
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and generated files
+*.tmp
+*.bak
+*.log
+.cache/
+tmp/
+temp/
+build/
+dist/
